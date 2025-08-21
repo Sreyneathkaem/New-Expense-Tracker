@@ -93,7 +93,7 @@ public class Category extends DefaultCategory {
         } catch (SQLException e) {
             e.printStackTrace();
         }
-        return "C" + String.format("%07d", max + 1);
+        return "C" + String.format("%02d", max + 1);
     }
 
     public static void addCategory(Scanner sc, String currentUserId) {

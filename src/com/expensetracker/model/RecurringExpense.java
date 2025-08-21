@@ -93,7 +93,7 @@ public class RecurringExpense {
         } catch (SQLException e) {
             e.printStackTrace();
         }
-        return "R" + String.format("%07d", max + 1);
+        return "R" + String.format("%02d", max + 1);
     }
 
     public static void addRecurringExpense(Scanner sc, String currentUserId) {
@@ -129,7 +129,7 @@ public class RecurringExpense {
             }
         }
 
-        System.out.print("Enter Category ID (e.g., C0000001): ");
+        System.out.print("Enter Category ID (e.g., C01): ");
         String categoryId = sc.nextLine();
 
         Category category = Category.findCategoryById(categoryId, currentUserId);

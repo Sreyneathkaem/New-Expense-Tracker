@@ -14,6 +14,7 @@ import java.time.format.DateTimeParseException;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 
+
 public class MainDashboardGUI extends JFrame {
     private User loggedInUser;
     private JLabel welcomeLabel;
@@ -178,7 +179,7 @@ public class MainDashboardGUI extends JFrame {
         JTextField noteField = new JTextField();
         Object[] message = {
                 "Expense Amount:", amountField,
-                "Category ID (e.g., C0000001):", categoryIdField,
+                "Category ID (e.g., C01):", categoryIdField,
                 "Expense Date (YYYY-MM-DD):", dateField,
                 "Note (optional):", noteField
         };

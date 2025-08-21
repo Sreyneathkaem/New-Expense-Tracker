@@ -66,7 +66,7 @@ public class Expense extends DefaultExpense {
         } catch (SQLException e) {
             e.printStackTrace();
         }
-        return "E" + String.format("%07d", max + 1);
+        return "E" + String.format("%02d", max + 1);
     }
 
     public static void addExpense(Scanner sc, String currentUserId) {
@@ -74,7 +74,7 @@ public class Expense extends DefaultExpense {
         double amount = sc.nextDouble();
         sc.nextLine();
 
-        System.out.print("Enter Category ID (e.g., C0000001): ");
+        System.out.print("Enter Category ID (e.g., C01): ");
         String categoryId = sc.nextLine();
 
         Category category = Category.findCategoryById(categoryId, currentUserId);
